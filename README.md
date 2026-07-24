@@ -18,8 +18,18 @@
 
 ## 安装
 
-1. 将 `obsidian-color.skill` 文件安装到 Claude Code
-2. 或者将整个 `obsidian-color-boost/` 文件夹放入 `.claude/skills/` 目录
+将整个 `obsidian-color-boost/` 文件夹放入 `.claude/skills/` 目录即可。
+
+```
+.claude/
+└── skills/
+    └── obsidian-color-boost/
+        ├── SKILL.md
+        ├── README.md
+        ├── LICENSE
+        └── references/
+            └── css-selectors.md
+```
 
 ## 使用
 
