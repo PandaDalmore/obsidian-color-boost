@@ -1,0 +1,69 @@
+/* ============================================================
+ * Obsidian 通用颜色 Snippet — 复制粘贴即用
+ * 保存到 .obsidian/snippets/ 后在 设置→外观→CSS代码片段 中启用
+ * ============================================================ */
+
+/* ============================================================
+ * 第一部分：📁 目录颜色（所有文件夹+文件）
+ * 用 CSS 变量统一改文字颜色，兼容 Minimal 等主流主题
+ * ============================================================ */
+
+/* 👇 默认颜色：所有文件夹和文件的基础颜色 */
+.nav-folder-title,
+.nav-file-title {
+  --nav-item-color: #5C9E8F; /* ← 改这里的色值，替换为你想要的颜色 */
+}
+
+/* 👇 悬浮颜色：鼠标划过文件夹/文件时的颜色 */
+.nav-folder-title:hover,
+.nav-file-title:hover {
+  --nav-item-color-hover: #EFB57E; /* ← 改这里的色值 */
+}
+
+
+/* ============================================================
+ * 第二部分：📝 Markdown 内容颜色（标题 + 粗体 + 斜体）
+ * 同时覆盖阅读模式和实时预览/源码模式
+ * ============================================================ */
+
+/* 👇 H1 一级标题：文章大标题的颜色 */
+.markdown-reading-view h1,
+.markdown-preview-view h1,
+.cm-header-1 {
+  color: #9B2226 !important; /* ← 改这里的色值 */
+}
+
+/* 👇 H2 二级标题 */
+.markdown-reading-view h2,
+.markdown-preview-view h2,
+.cm-header-2 {
+  color: #BB3E03 !important; /* ← 改这里的色值 */
+}
+
+/* 👇 H3 三级标题 */
+.markdown-reading-view h3,
+.markdown-preview-view h3,
+.cm-header-3 {
+  color: #EE9B00 !important; /* ← 改这里的色值 */
+}
+
+/* 👇 H4 四级标题 */
+.markdown-reading-view h4,
+.markdown-preview-view h4,
+.cm-header-4 {
+  color: #0A9396 !important; /* ← 改这里的色值 */
+}
+
+/* 👇 粗体：文章中 **加粗** 文字的颜色 */
+.markdown-reading-view strong,
+.markdown-reading-view b,
+.cm-strong {
+  color: #CA6702 !important; /* ← 改这里的色值 */
+}
+
+/* 👇 斜体：文章中 *斜体* 文字的颜色 */
+.markdown-reading-view em,
+.markdown-reading-view i,
+.cm-em {
+  color: #5C9E8F !important; /* ← 改这里的色值 */
+}
