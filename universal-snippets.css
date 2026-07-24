@@ -22,21 +22,21 @@
 .nav-folder-title[data-path="你的文件夹名"],
 .nav-folder-title[data-path^="你的文件夹名/"],
 .nav-file-title[data-path^="你的文件夹名/"] {
-  --nav-item-color: #5C9E8F; /* ← 改这里（此文件夹及其内容的颜色） */
+  --nav-item-color: #9B2226; /* ← 改这里（此文件夹及其内容的颜色） */
 }
 
 /* --- 文件夹2 --- */
 .nav-folder-title[data-path="另一个文件夹"],
 .nav-folder-title[data-path^="另一个文件夹/"],
 .nav-file-title[data-path^="另一个文件夹/"] {
-  --nav-item-color: #EFB57E; /* ← 改这里 */
+  --nav-item-color: #BB3E03; /* ← 改这里 */
 }
 
 /* --- 文件夹3 --- */
 .nav-folder-title[data-path="第三个文件夹"],
 .nav-folder-title[data-path^="第三个文件夹/"],
 .nav-file-title[data-path^="第三个文件夹/"] {
-  --nav-item-color: #C49A6C; /* ← 改这里 */
+  --nav-item-color: #EE9B00; /* ← 改这里 */
 }
 
 /* ... 按需复制上面的代码块，替换文件夹名和色值 ... */
